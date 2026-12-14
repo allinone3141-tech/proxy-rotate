@@ -1,0 +1,12 @@
+# Build
+android/build/
+android/app/build/
+android/.gradle/
+android/local.properties
+*.apk
+!ProxyRotate.apk
+
+# Secrets : cle de signature de l'app (a garder en lieu sur, jamais sur GitHub)
+android/keystore/
+android/keystore.properties
+*.jks

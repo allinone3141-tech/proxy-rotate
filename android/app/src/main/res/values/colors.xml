@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#7C3AED</color>
+    <color name="accent_dark">#5B21B6</color>
+    <color name="bg">#F5F3FA</color>
+    <color name="card">#FFFFFF</color>
+    <color name="text">#1C1530</color>
+    <color name="muted">#6B6480</color>
+    <color name="panel">#E61C1530</color>
+    <color name="ok">#16A34A</color>
+    <color name="warn">#F59E0B</color>
+    <color name="err">#DC2626</color>
+    <color name="ic_bg">#7C3AED</color>
+</resources>
